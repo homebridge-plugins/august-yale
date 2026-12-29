@@ -1,7 +1,7 @@
 {
   "name": "august-yale",
   "type": "module",
-  "version": "1.2.11",
+  "version": "1.2.12",
   "description": "API module for interacting with and receiving events from August smart locks",
   "author": {
     "name": "donavanbecker",
