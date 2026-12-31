@@ -9,6 +9,7 @@
 - chore(deps): update the antfu eslint config to v11
 - chore: use the same scripts and tools as the plugins
 - chore(github): remove the old release files, which nothing uses
+- chore(deps): dependency updates
 
 ## [1.2.5](https://github.com/homebridge-plugins/august-yale/compare/v1.2.4...v1.2.5) (2026-07-22)
 
