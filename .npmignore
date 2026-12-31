@@ -16,10 +16,6 @@ tsconfig.json
 
 .vscode
 
-# nodemon
-
-nodemon.json
-
 # Logs
 
 logs

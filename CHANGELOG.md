@@ -7,6 +7,7 @@
 - chore(github): remove the stale workflow, which nothing uses any more
 - ci: check that the changelog lists each commit, like in the plugins
 - chore(deps): update the antfu eslint config to v11
+- chore: use the same scripts and tools as the plugins
 
 ## [1.2.5](https://github.com/homebridge-plugins/august-yale/compare/v1.2.4...v1.2.5) (2026-07-22)
 

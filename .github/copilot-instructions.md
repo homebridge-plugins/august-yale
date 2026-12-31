@@ -42,9 +42,6 @@ npm run docs
 ### Development Workflow Commands
 
 ```bash
-# Clean build artifacts
-npm run clean
-
 # Auto-fix linting issues
 npm run lint:fix
 
@@ -58,10 +55,6 @@ npm run test:watch
 
 # Validate documentation without generating files
 npm run docs:lint
-
-# Build with watch mode (development)
-npm run watch
-# Builds, links globally, and watches for changes with nodemon
 ```
 
 ## Validation
