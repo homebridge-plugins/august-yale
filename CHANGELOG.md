@@ -6,6 +6,7 @@
 - chore(github): let Dependabot check for updates once a month, with small updates together
 - chore(github): remove the stale workflow, which nothing uses any more
 - ci: check that the changelog lists each commit, like in the plugins
+- chore(deps): update the antfu eslint config to v11
 
 ## [1.2.5](https://github.com/homebridge-plugins/august-yale/compare/v1.2.4...v1.2.5) (2026-07-22)
 
