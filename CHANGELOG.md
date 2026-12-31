@@ -1,3 +1,12 @@
+## v1.2.13 (Pending Release)
+
+### Changed
+
+- docs: use a new logo in the readme
+- chore(github): let Dependabot check for updates once a month, with small updates together
+- chore(github): remove the stale workflow, which nothing uses any more
+- ci: check that the changelog lists each commit, like in the plugins
+
 ## [1.2.5](https://github.com/homebridge-plugins/august-yale/compare/v1.2.4...v1.2.5) (2026-07-22)
 
 
